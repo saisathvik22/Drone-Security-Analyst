@@ -1,0 +1,8 @@
+
+frame_id,time,location,description,altitude
+1,10:00,Main Gate,Blue truck entered the gate,20
+2,10:05,Parking Area,Two people walking,25
+3,10:30,Garage,Blue truck parked,20
+4,00:01,Main Gate,Person standing near the gate,18
+5,00:05,Main Gate,Person still standing near the gate,18
+6,12:00,Garage,Blue Ford F150 near garage,22
